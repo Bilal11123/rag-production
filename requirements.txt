@@ -1,0 +1,9 @@
+fastapi
+inngest
+llama-index-core
+llama-index-readers-file
+python-dotenv
+qdrant-client==1.8.2
+uvicorn
+streamlit
+openai
